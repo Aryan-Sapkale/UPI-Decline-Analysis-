@@ -1,0 +1,809 @@
+{
+  "month": "2025-08",
+  "publisher": "National Payments Corporation of India",
+  "source": "https://www.npci.org.in/what-we-do/upi/upi-ecosystem-statistics",
+  "remitter": [
+    {
+      "source_rank": 1,
+      "member": "State Bank of India",
+      "volume_mn": "5,368.74",
+      "approved": "93.66%",
+      "business_decline": "5.92%",
+      "technical_decline": "0.42%"
+    },
+    {
+      "source_rank": 2,
+      "member": "HDFC Bank Ltd.",
+      "volume_mn": "1,581.09",
+      "approved": "95.37%",
+      "business_decline": "4.63%",
+      "technical_decline": "0.01%"
+    },
+    {
+      "source_rank": 3,
+      "member": "Bank of Baroda",
+      "volume_mn": "1,369.53",
+      "approved": "91.44%",
+      "business_decline": "8.50%",
+      "technical_decline": "0.05%"
+    },
+    {
+      "source_rank": 4,
+      "member": "Union Bank of India",
+      "volume_mn": "1,233.20",
+      "approved": "92.23%",
+      "business_decline": "7.02%",
+      "technical_decline": "0.75%"
+    },
+    {
+      "source_rank": 5,
+      "member": "Punjab National Bank",
+      "volume_mn": "1,131.31",
+      "approved": "91.20%",
+      "business_decline": "8.61%",
+      "technical_decline": "0.19%"
+    },
+    {
+      "source_rank": 6,
+      "member": "Kotak Mahindra Bank",
+      "volume_mn": "978.17",
+      "approved": "92.39%",
+      "business_decline": "7.47%",
+      "technical_decline": "0.13%"
+    },
+    {
+      "source_rank": 7,
+      "member": "Canara Bank",
+      "volume_mn": "970.63",
+      "approved": "92.73%",
+      "business_decline": "6.92%",
+      "technical_decline": "0.36%"
+    },
+    {
+      "source_rank": 8,
+      "member": "Axis Bank Ltd.",
+      "volume_mn": "902.87",
+      "approved": "94.96%",
+      "business_decline": "5.03%",
+      "technical_decline": "0.02%"
+    },
+    {
+      "source_rank": 9,
+      "member": "ICICI Bank Ltd.",
+      "volume_mn": "752.78",
+      "approved": "95.66%",
+      "business_decline": "3.82%",
+      "technical_decline": "0.52%"
+    },
+    {
+      "source_rank": 10,
+      "member": "India Post Payments Bank Limited",
+      "volume_mn": "674.59",
+      "approved": "87.92%",
+      "business_decline": "11.15%",
+      "technical_decline": "0.93%"
+    },
+    {
+      "source_rank": 11,
+      "member": "Indian Bank",
+      "volume_mn": "653.87",
+      "approved": "93.05%",
+      "business_decline": "6.81%",
+      "technical_decline": "0.14%"
+    },
+    {
+      "source_rank": 12,
+      "member": "Airtel Payments Bank Limited",
+      "volume_mn": "637.23",
+      "approved": "85.83%",
+      "business_decline": "14.05%",
+      "technical_decline": "0.12%"
+    },
+    {
+      "source_rank": 13,
+      "member": "Bank Of India",
+      "volume_mn": "605.10",
+      "approved": "88.96%",
+      "business_decline": "6.72%",
+      "technical_decline": "4.32%"
+    },
+    {
+      "source_rank": 14,
+      "member": "Indian Overseas Bank",
+      "volume_mn": "330.15",
+      "approved": "92.90%",
+      "business_decline": "6.47%",
+      "technical_decline": "0.64%"
+    },
+    {
+      "source_rank": 15,
+      "member": "Central Bank of India",
+      "volume_mn": "307.77",
+      "approved": "91.12%",
+      "business_decline": "7.81%",
+      "technical_decline": "1.08%"
+    },
+    {
+      "source_rank": 16,
+      "member": "UCO Bank",
+      "volume_mn": "283.93",
+      "approved": "91.70%",
+      "business_decline": "7.93%",
+      "technical_decline": "0.37%"
+    },
+    {
+      "source_rank": 17,
+      "member": "Federal Bank Ltd.",
+      "volume_mn": "266.43",
+      "approved": "93.11%",
+      "business_decline": "6.30%",
+      "technical_decline": "0.59%"
+    },
+    {
+      "source_rank": 18,
+      "member": "Fino Payments Bank Ltd.",
+      "volume_mn": "237.47",
+      "approved": "86.17%",
+      "business_decline": "12.42%",
+      "technical_decline": "1.42%"
+    },
+    {
+      "source_rank": 19,
+      "member": "Bank of Maharashtra",
+      "volume_mn": "218.97",
+      "approved": "93.57%",
+      "business_decline": "6.37%",
+      "technical_decline": "0.06%"
+    },
+    {
+      "source_rank": 20,
+      "member": "Indusind Bank Ltd.",
+      "volume_mn": "216.95",
+      "approved": "90.15%",
+      "business_decline": "9.59%",
+      "technical_decline": "0.26%"
+    },
+    {
+      "source_rank": 21,
+      "member": "IDBI Bank Ltd.",
+      "volume_mn": "206.69",
+      "approved": "92.78%",
+      "business_decline": "6.38%",
+      "technical_decline": "0.83%"
+    },
+    {
+      "source_rank": 22,
+      "member": "Yes Bank Ltd.",
+      "volume_mn": "177.66",
+      "approved": "91.49%",
+      "business_decline": "8.37%",
+      "technical_decline": "0.15%"
+    },
+    {
+      "source_rank": 23,
+      "member": "Karnataka Bank",
+      "volume_mn": "142.00",
+      "approved": "92.82%",
+      "business_decline": "7.11%",
+      "technical_decline": "0.07%"
+    },
+    {
+      "source_rank": 24,
+      "member": "Tri O Tech Solutions Private Limited",
+      "volume_mn": "134.92",
+      "approved": "100.00%",
+      "business_decline": "0.00%",
+      "technical_decline": "0.00%"
+    },
+    {
+      "source_rank": 25,
+      "member": "IDFC Bank Ltd.",
+      "volume_mn": "120.47",
+      "approved": "93.64%",
+      "business_decline": "6.28%",
+      "technical_decline": "0.08%"
+    },
+    {
+      "source_rank": 26,
+      "member": "The Jammu & Kashmir Bank Limited",
+      "volume_mn": "99.01",
+      "approved": "93.01%",
+      "business_decline": "5.82%",
+      "technical_decline": "1.17%"
+    },
+    {
+      "source_rank": 27,
+      "member": "Karur Vysya Bank",
+      "volume_mn": "95.13",
+      "approved": "92.90%",
+      "business_decline": "6.51%",
+      "technical_decline": "0.59%"
+    },
+    {
+      "source_rank": 28,
+      "member": "Bandhan Bank limited",
+      "volume_mn": "92.44",
+      "approved": "94.48%",
+      "business_decline": "5.37%",
+      "technical_decline": "0.15%"
+    },
+    {
+      "source_rank": 29,
+      "member": "AU Small Finance Bank",
+      "volume_mn": "79.26",
+      "approved": "88.14%",
+      "business_decline": "9.53%",
+      "technical_decline": "2.33%"
+    },
+    {
+      "source_rank": 30,
+      "member": "The South Indian Bank Limited",
+      "volume_mn": "76.06",
+      "approved": "95.03%",
+      "business_decline": "4.73%",
+      "technical_decline": "0.24%"
+    },
+    {
+      "source_rank": 31,
+      "member": "JIO Payments Bank Ltd",
+      "volume_mn": "61.01",
+      "approved": "84.15%",
+      "business_decline": "12.30%",
+      "technical_decline": "3.55%"
+    },
+    {
+      "source_rank": 32,
+      "member": "Punjab and Sind Bank",
+      "volume_mn": "59.04",
+      "approved": "90.64%",
+      "business_decline": "8.50%",
+      "technical_decline": "0.86%"
+    },
+    {
+      "source_rank": 33,
+      "member": "City Union Bank",
+      "volume_mn": "57.26",
+      "approved": "92.59%",
+      "business_decline": "7.30%",
+      "technical_decline": "0.11%"
+    },
+    {
+      "source_rank": 34,
+      "member": "Tamilnad Mercantile Bank Limited",
+      "volume_mn": "55.86",
+      "approved": "92.16%",
+      "business_decline": "6.56%",
+      "technical_decline": "1.28%"
+    },
+    {
+      "source_rank": 35,
+      "member": "Ujjivan Small Finance Bank Limited",
+      "volume_mn": "54.77",
+      "approved": "90.46%",
+      "business_decline": "8.26%",
+      "technical_decline": "1.28%"
+    },
+    {
+      "source_rank": 36,
+      "member": "Baroda U.P. Bank",
+      "volume_mn": "53.78",
+      "approved": "87.67%",
+      "business_decline": "4.69%",
+      "technical_decline": "7.63%"
+    },
+    {
+      "source_rank": 37,
+      "member": "NSDL Payments Bank Limited",
+      "volume_mn": "51.33",
+      "approved": "85.08%",
+      "business_decline": "13.62%",
+      "technical_decline": "1.30%"
+    },
+    {
+      "source_rank": 38,
+      "member": "Kerala Gramin Bank",
+      "volume_mn": "50.92",
+      "approved": "90.77%",
+      "business_decline": "6.54%",
+      "technical_decline": "2.69%"
+    },
+    {
+      "source_rank": 39,
+      "member": "Telangana Grameena Bank",
+      "volume_mn": "40.42",
+      "approved": "88.02%",
+      "business_decline": "9.51%",
+      "technical_decline": "2.47%"
+    },
+    {
+      "source_rank": 40,
+      "member": "Maharashtra Gramin Bank",
+      "volume_mn": "38.08",
+      "approved": "83.77%",
+      "business_decline": "13.79%",
+      "technical_decline": "2.44%"
+    },
+    {
+      "source_rank": 41,
+      "member": "ESAF Small Finance Bank Ltd",
+      "volume_mn": "34.96",
+      "approved": "95.92%",
+      "business_decline": "4.01%",
+      "technical_decline": "0.08%"
+    },
+    {
+      "source_rank": 42,
+      "member": "Karnataka Gramin Bank",
+      "volume_mn": "34.89",
+      "approved": "88.91%",
+      "business_decline": "9.83%",
+      "technical_decline": "1.26%"
+    },
+    {
+      "source_rank": 43,
+      "member": "Rajasthan Marudhara Gramin Bank",
+      "volume_mn": "32.73",
+      "approved": "85.57%",
+      "business_decline": "11.74%",
+      "technical_decline": "2.69%"
+    },
+    {
+      "source_rank": 44,
+      "member": "RBL Bank Ltd.",
+      "volume_mn": "32.15",
+      "approved": "92.71%",
+      "business_decline": "6.73%",
+      "technical_decline": "0.56%"
+    },
+    {
+      "source_rank": 45,
+      "member": "Andhra Pragathi Grameena Bank",
+      "volume_mn": "32.07",
+      "approved": "83.11%",
+      "business_decline": "13.12%",
+      "technical_decline": "3.77%"
+    },
+    {
+      "source_rank": 46,
+      "member": "DBS Bank India Limited",
+      "volume_mn": "31.37",
+      "approved": "92.08%",
+      "business_decline": "6.44%",
+      "technical_decline": "1.48%"
+    },
+    {
+      "source_rank": 47,
+      "member": "Saraswat Co-operative Bank",
+      "volume_mn": "30.02",
+      "approved": "94.06%",
+      "business_decline": "4.57%",
+      "technical_decline": "1.37%"
+    },
+    {
+      "source_rank": 48,
+      "member": "Equitas Small Finance Bank",
+      "volume_mn": "29.43",
+      "approved": "91.02%",
+      "business_decline": "8.64%",
+      "technical_decline": "0.33%"
+    },
+    {
+      "source_rank": 49,
+      "member": "Axis Bank Credit Card",
+      "volume_mn": "28.41",
+      "approved": "95.02%",
+      "business_decline": "4.91%",
+      "technical_decline": "0.08%"
+    },
+    {
+      "source_rank": 50,
+      "member": "Sarva Haryana Gramin Bank",
+      "volume_mn": "26.50",
+      "approved": "92.03%",
+      "business_decline": "4.46%",
+      "technical_decline": "3.51%"
+    }
+  ],
+  "beneficiary": [
+    {
+      "source_rank": 1,
+      "member": "Yes Bank Ltd.",
+      "volume_mn": "8,090.56",
+      "approved": "99.95%",
+      "business_decline": "0.00%",
+      "technical_decline": "0.04%"
+    },
+    {
+      "source_rank": 2,
+      "member": "State Bank of India",
+      "volume_mn": "2,060.53",
+      "approved": "99.53%",
+      "business_decline": "0.16%",
+      "technical_decline": "0.31%"
+    },
+    {
+      "source_rank": 3,
+      "member": "Axis Bank Ltd.",
+      "volume_mn": "2,034.50",
+      "approved": "99.84%",
+      "business_decline": "0.16%",
+      "technical_decline": "0.00%"
+    },
+    {
+      "source_rank": 4,
+      "member": "HDFC Bank Ltd.",
+      "volume_mn": "1,018.91",
+      "approved": "99.25%",
+      "business_decline": "0.75%",
+      "technical_decline": "0.01%"
+    },
+    {
+      "source_rank": 5,
+      "member": "ICICI Bank Ltd.",
+      "volume_mn": "555.60",
+      "approved": "99.53%",
+      "business_decline": "0.24%",
+      "technical_decline": "0.24%"
+    },
+    {
+      "source_rank": 6,
+      "member": "Bank of Baroda",
+      "volume_mn": "528.94",
+      "approved": "99.71%",
+      "business_decline": "0.26%",
+      "technical_decline": "0.03%"
+    },
+    {
+      "source_rank": 7,
+      "member": "Airtel Payments Bank Limited",
+      "volume_mn": "489.64",
+      "approved": "98.09%",
+      "business_decline": "1.86%",
+      "technical_decline": "0.05%"
+    },
+    {
+      "source_rank": 8,
+      "member": "Union Bank of India",
+      "volume_mn": "475.30",
+      "approved": "99.34%",
+      "business_decline": "0.09%",
+      "technical_decline": "0.57%"
+    },
+    {
+      "source_rank": 9,
+      "member": "Canara Bank",
+      "volume_mn": "453.65",
+      "approved": "99.55%",
+      "business_decline": "0.11%",
+      "technical_decline": "0.34%"
+    },
+    {
+      "source_rank": 10,
+      "member": "Punjab National Bank",
+      "volume_mn": "446.99",
+      "approved": "99.54%",
+      "business_decline": "0.25%",
+      "technical_decline": "0.21%"
+    },
+    {
+      "source_rank": 11,
+      "member": "Kotak Mahindra Bank",
+      "volume_mn": "372.03",
+      "approved": "98.66%",
+      "business_decline": "1.16%",
+      "technical_decline": "0.18%"
+    },
+    {
+      "source_rank": 12,
+      "member": "Federal Bank Ltd.",
+      "volume_mn": "368.44",
+      "approved": "99.36%",
+      "business_decline": "0.20%",
+      "technical_decline": "0.44%"
+    },
+    {
+      "source_rank": 13,
+      "member": "India Post Payments Bank Limited",
+      "volume_mn": "295.38",
+      "approved": "97.82%",
+      "business_decline": "1.24%",
+      "technical_decline": "0.94%"
+    },
+    {
+      "source_rank": 14,
+      "member": "Indian Bank",
+      "volume_mn": "291.64",
+      "approved": "99.74%",
+      "business_decline": "0.14%",
+      "technical_decline": "0.12%"
+    },
+    {
+      "source_rank": 15,
+      "member": "Bank Of India",
+      "volume_mn": "259.40",
+      "approved": "95.20%",
+      "business_decline": "0.73%",
+      "technical_decline": "4.07%"
+    },
+    {
+      "source_rank": 16,
+      "member": "Indusind Bank Ltd.",
+      "volume_mn": "202.41",
+      "approved": "99.61%",
+      "business_decline": "0.28%",
+      "technical_decline": "0.11%"
+    },
+    {
+      "source_rank": 17,
+      "member": "Indian Overseas Bank",
+      "volume_mn": "152.37",
+      "approved": "98.98%",
+      "business_decline": "0.34%",
+      "technical_decline": "0.68%"
+    },
+    {
+      "source_rank": 18,
+      "member": "Unity Small Finance Bank Limited",
+      "volume_mn": "140.77",
+      "approved": "99.93%",
+      "business_decline": "0.00%",
+      "technical_decline": "0.06%"
+    },
+    {
+      "source_rank": 19,
+      "member": "Central Bank of India",
+      "volume_mn": "139.58",
+      "approved": "98.78%",
+      "business_decline": "0.45%",
+      "technical_decline": "0.77%"
+    },
+    {
+      "source_rank": 20,
+      "member": "UCO Bank",
+      "volume_mn": "120.45",
+      "approved": "99.29%",
+      "business_decline": "0.34%",
+      "technical_decline": "0.37%"
+    },
+    {
+      "source_rank": 21,
+      "member": "RBL Bank Ltd.",
+      "volume_mn": "96.09",
+      "approved": "99.64%",
+      "business_decline": "0.05%",
+      "technical_decline": "0.31%"
+    },
+    {
+      "source_rank": 22,
+      "member": "Fino Payments Bank Ltd.",
+      "volume_mn": "90.11",
+      "approved": "97.28%",
+      "business_decline": "1.44%",
+      "technical_decline": "1.28%"
+    },
+    {
+      "source_rank": 23,
+      "member": "IDBI Bank Ltd.",
+      "volume_mn": "85.28",
+      "approved": "99.24%",
+      "business_decline": "0.34%",
+      "technical_decline": "0.42%"
+    },
+    {
+      "source_rank": 24,
+      "member": "Bank of Maharashtra",
+      "volume_mn": "84.48",
+      "approved": "99.72%",
+      "business_decline": "0.23%",
+      "technical_decline": "0.04%"
+    },
+    {
+      "source_rank": 25,
+      "member": "Tri O Tech Solutions Private Limited",
+      "volume_mn": "61.83",
+      "approved": "98.81%",
+      "business_decline": "1.19%",
+      "technical_decline": "0.01%"
+    },
+    {
+      "source_rank": 26,
+      "member": "Karnataka Bank",
+      "volume_mn": "61.63",
+      "approved": "99.60%",
+      "business_decline": "0.24%",
+      "technical_decline": "0.16%"
+    },
+    {
+      "source_rank": 27,
+      "member": "NSDL Payments Bank Limited",
+      "volume_mn": "59.43",
+      "approved": "98.64%",
+      "business_decline": "0.963%",
+      "technical_decline": "0.40%"
+    },
+    {
+      "source_rank": 28,
+      "member": "Suryoday Small Finance Bank Limited",
+      "volume_mn": "55.98",
+      "approved": "95.93%",
+      "business_decline": "0.43%",
+      "technical_decline": "3.64%"
+    },
+    {
+      "source_rank": 29,
+      "member": "One Mobikwik Systems Limited",
+      "volume_mn": "55.53",
+      "approved": "99.85%",
+      "business_decline": "0.00%",
+      "technical_decline": "0.15%"
+    },
+    {
+      "source_rank": 30,
+      "member": "The Jammu & Kashmir Bank Limited",
+      "volume_mn": "53.04",
+      "approved": "99.13%",
+      "business_decline": "0.40%",
+      "technical_decline": "0.47%"
+    },
+    {
+      "source_rank": 31,
+      "member": "IDFC Bank Ltd.",
+      "volume_mn": "52.91",
+      "approved": "99.05%",
+      "business_decline": "0.87%",
+      "technical_decline": "0.08%"
+    },
+    {
+      "source_rank": 32,
+      "member": "Bandhan Bank limited",
+      "volume_mn": "52.76",
+      "approved": "99.43%",
+      "business_decline": "0.44%",
+      "technical_decline": "0.13%"
+    },
+    {
+      "source_rank": 33,
+      "member": "JIO Payments Bank Ltd",
+      "volume_mn": "52.59",
+      "approved": "97.18%",
+      "business_decline": "0.99%",
+      "technical_decline": "1.83%"
+    },
+    {
+      "source_rank": 34,
+      "member": "The South Indian Bank Limited",
+      "volume_mn": "47.86",
+      "approved": "99.84%",
+      "business_decline": "0.12%",
+      "technical_decline": "0.05%"
+    },
+    {
+      "source_rank": 35,
+      "member": "Karur Vysya Bank",
+      "volume_mn": "45.74",
+      "approved": "99.29%",
+      "business_decline": "0.31%",
+      "technical_decline": "0.40%"
+    },
+    {
+      "source_rank": 36,
+      "member": "Tamilnad Mercantile Bank Limited",
+      "volume_mn": "37.31",
+      "approved": "98.56%",
+      "business_decline": "0.18%",
+      "technical_decline": "1.26%"
+    },
+    {
+      "source_rank": 37,
+      "member": "AU Small Finance Bank",
+      "volume_mn": "35.14",
+      "approved": "97.79%",
+      "business_decline": "0.48%",
+      "technical_decline": "1.73%"
+    },
+    {
+      "source_rank": 38,
+      "member": "City Union Bank",
+      "volume_mn": "31.86",
+      "approved": "99.39%",
+      "business_decline": "0.42%",
+      "technical_decline": "0.19%"
+    },
+    {
+      "source_rank": 39,
+      "member": "Kerala Gramin Bank",
+      "volume_mn": "29.20",
+      "approved": "97.99%",
+      "business_decline": "0.30%",
+      "technical_decline": "1.71%"
+    },
+    {
+      "source_rank": 40,
+      "member": "Citi Bank",
+      "volume_mn": "26.55",
+      "approved": "99.76%",
+      "business_decline": "0.20%",
+      "technical_decline": "0.04%"
+    },
+    {
+      "source_rank": 41,
+      "member": "Ujjivan Small Finance Bank Limited",
+      "volume_mn": "26.46",
+      "approved": "98.48%",
+      "business_decline": "0.21%",
+      "technical_decline": "1.31%"
+    },
+    {
+      "source_rank": 42,
+      "member": "Punjab and Sind Bank",
+      "volume_mn": "26.13",
+      "approved": "98.25%",
+      "business_decline": "0.89%",
+      "technical_decline": "0.86%"
+    },
+    {
+      "source_rank": 43,
+      "member": "Baroda U.P. Bank",
+      "volume_mn": "25.04",
+      "approved": "94.27%",
+      "business_decline": "0.23%",
+      "technical_decline": "5.50%"
+    },
+    {
+      "source_rank": 44,
+      "member": "Telangana Grameena Bank",
+      "volume_mn": "18.32",
+      "approved": "98.04%",
+      "business_decline": "0.37%",
+      "technical_decline": "1.58%"
+    },
+    {
+      "source_rank": 45,
+      "member": "Karnataka Gramin Bank",
+      "volume_mn": "16.55",
+      "approved": "98.92%",
+      "business_decline": "0.25%",
+      "technical_decline": "0.83%"
+    },
+    {
+      "source_rank": 46,
+      "member": "ESAF Small Finance Bank Ltd",
+      "volume_mn": "15.98",
+      "approved": "99.40%",
+      "business_decline": "0.50%",
+      "technical_decline": "0.10%"
+    },
+    {
+      "source_rank": 47,
+      "member": "Maharashtra Gramin Bank",
+      "volume_mn": "15.93",
+      "approved": "96.71%",
+      "business_decline": "0.18%",
+      "technical_decline": "3.11%"
+    },
+    {
+      "source_rank": 48,
+      "member": "Rajasthan Marudhara Gramin Bank",
+      "volume_mn": "14.83",
+      "approved": "84.53%",
+      "business_decline": "1.67%",
+      "technical_decline": "13.80%"
+    },
+    {
+      "source_rank": 49,
+      "member": "Equitas Small Finance Bank",
+      "volume_mn": "14.82",
+      "approved": "97.67%",
+      "business_decline": "1.98%",
+      "technical_decline": "0.35%"
+    },
+    {
+      "source_rank": 50,
+      "member": "Andhra Pragathi Grameena Bank",
+      "volume_mn": "14.55",
+      "approved": "95.89%",
+      "business_decline": "1.01%",
+      "technical_decline": "3.10%"
+    }
+  ]
+}
